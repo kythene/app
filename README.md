@@ -1,6 +1,6 @@
 # Kythene, self-hosted
 
-Kythene is the all-in-one for an AI-native team working together with their AI: the work they share and review, a memory and wiki they all recall, the facts and decisions they've settled, the asks that pass between people and agents, and the toolkits and integrations each person's AI is given.
+Kythene is the neutral hub where a team's people and AI agents work together. It takes agents from any vendor, keeps one record of knowledge, decisions and work with a name on every change, and holds each agent to what it may read and what it may send to a more trusted one.
 
 Self-hosting keeps all of that inside your own network - your servers, your data,
 including the embeddings behind recall. This repository is how you run Kythene on
@@ -17,7 +17,7 @@ ghcr.io/kythene/app:latest
 ```
 
 Pin a release for a reproducible deploy, for example
-`ghcr.io/kythene/app:v0.188.0`. The image is the same Kythene the hosted
+`ghcr.io/kythene/app:v0.189.0`. The image is the same Kythene the hosted
 service runs; a self-host instance serves its MCP endpoint on your own domain.
 
 ## Run it
